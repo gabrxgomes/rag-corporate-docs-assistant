@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.egg-info/
+.pytest_cache/
+
+# Vector store / cache data generated at runtime
+chroma_db/
+.embedding_cache/
+
+# Personal notes / local-only docs not meant for the public repo
+contexto-vaga-rag.md
+tutorial.md
+replicar-e-adaptar.md
